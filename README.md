@@ -20,8 +20,8 @@ Platform untuk menyampaikan pesan kepada seseorang secara anonim, tanpa si pener
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/username/komatik-app.git
-cd komatik-app
+git clone https://github.com/zeeisbusy/Komatik.git
+cd Komatik
 ```
 
 ### 2. Install Dependencies
@@ -32,7 +32,7 @@ npm install
 ### 3. Setup File `.env.local`
 Buat file baru bernama `.env.local` di **root folder project** — sejajar dengan `package.json`, bukan di dalam folder `src` atau `app`:
 ```
-komatik-app/
+Komatik/
 ├── app/
 ├── src/
 ├── public/
